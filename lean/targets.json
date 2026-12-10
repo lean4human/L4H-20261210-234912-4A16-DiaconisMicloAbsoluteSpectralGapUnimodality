@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-234912-4A16-DiaconisMicloAbsoluteSpectralGapUnimodality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\ge 2$, do there exist constants $0<c_1<c_2$, allowed to depend only on $n$, with the following property? For every finite Abelian group $G$ and symmetric generating set $S$ of size $n$, there is a parameter $a_0\\in[0,1]$ such that $a\\mapsto\\lambda(M^{(a)})$ is nondecreasing on $[0,a_0]$, is nonincreasing on $[a_0,1]$, and satisfies the following bounds at that same parameter.\n\n$$c_1\\sqrt{\\lambda(L)}\\le \\lambda(M^{(a_0)})\\le c_2\\sqrt{\\lambda(L)}.$$",
+          "title": "Diaconis–Miclo conjecture on unimodality of the absolute spectral gap",
+          "value": "The conjecture asks whether the absolute spectral gap is nondecreasing and then nonincreasing as speed persistence grows, with a square-root comparison at the same turning point and constants uniform for each generating-set size."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 2$，是否存在只允许依赖于 $n$ 的常数 $0<c_1<c_2$，使得对任意有限阿贝尔群 $G$ 及其大小为 $n$ 的对称生成集 $S$，都存在一个参数 $a_0\\in[0,1]$，让 $a\\mapsto\\lambda(M^{(a)})$ 在 $[0,a_0]$ 上单调不减、在 $[a_0,1]$ 上单调不增，并在该参数处满足以下双边估计？\n\n$$c_1\\sqrt{\\lambda(L)}\\le \\lambda(M^{(a_0)})\\le c_2\\sqrt{\\lambda(L)}.$$",
+          "title": "Diaconis–Miclo 绝对谱隙单峰性猜想",
+          "value": "该猜想询问绝对谱隙是否随速度保持概率先单调不减、后单调不增，以及同一个转折点的谱隙能否与一阶随机游走谱隙的平方根作双边比较，且比较常数对同样大小的生成集统一。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Persi Diaconis",
+          "Laurent Miclo"
+        ],
+        "locator": "Conjecture 1.3, p. 580. Spectral-gap definition on pp. 575–576, equations (1.6) and (1.8)–(1.10) on pp. 577–578, and the restriction to the support of the pair law on p. 582.",
+        "path": "README.md",
+        "prior_credit": "Persi Diaconis and Laurent Miclo posed the conjecture. The pinned Trureturing proof refutes its unimodality clause with a four-speed counterexample.",
+        "revision": "0851a9a9b1937596eb086ac3fe84e2a5bf6a61e5",
+        "sha256": "6638cd3103edcba9ca19b875e09500c6d0ee69539a9ecf02f212093673be9ecf"
+      },
+      "state": "preparing",
+      "target_digest": "ed93769e5cd97e0528f93a0151e03fa89f15d9c8c8e9f47b77718d81dff3a277"
+    }
+  }
 }
