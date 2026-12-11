@@ -24,6 +24,30 @@
           "value": "该猜想询问绝对谱隙是否随速度保持概率先单调不减、后单调不增，以及同一个转折点的谱隙能否与一阶随机游走谱隙的平方根作双边比较，且比较常数对同样大小的生成集统一。"
         }
       },
+      "review": {
+        "boundary_cases": "The closed intervals include the persistence endpoints and the common turning point, including singleton pieces. Two speeds are allowed. A zero first-order gap remains in scope and makes both comparison bounds zero.",
+        "correspondence": {
+          "conclusion": "There is one persistence parameter in the unit interval. The gap is nondecreasing up to that parameter and nonincreasing thereafter. Both bounds compare its value there with the square root of the first-order gap.",
+          "correspondence": "The Lean natural-number size binder captures the lower bound on cardinality. The constants are chosen before the instances at each size, reflecting the permitted cardinality dependence. The rest of the target permits the turning parameter to vary with the instance.",
+          "definitions": "Equations (1.6) and (1.8)–(1.10) give the kernels and the pair law. The paper defines the gap on stationary-mean-zero complex functions on pages 575–576 and uses the support of the law on page 582.",
+          "hypotheses": "The group is finite and Abelian. The finite generating set is closed under inversion and has at least two elements, following the setup on pages 577–578. The endpoint speed kernel in Conjecture 1.3 is the identity.",
+          "reviewer": "site-review-t8gotKZd3pJy0Wjpm4ybcBB7zCO1m_Od3U46ZQtSMRE",
+          "scope": "The target is the positive formulation of the original conjecture. The pinned Trureturing result refutes that conjunction through the monotonicity requirement. The paper discusses a distinct forbidden-reversal endpoint in Theorem 1.2.",
+          "source_statement": "Diaconis and Miclo, Conjecture 1.3 on printed page 580 of the 2013 journal edition, asks for a turning point with two monotonicity intervals and a two-sided square-root comparison at that point."
+        },
+        "dependencies": "The source target uses elementary finite group, matrix, summation, supremum, square-root and interval constructions from Mathlib. The fixed Trureturing result is a later independent answer and enters the solution file.",
+        "domains": "The position ranges over the finite group and each speed over the generating finset. The persistence parameter and bounds are real. The matrix entries act on complex-valued functions, with the invariant weighted-mean-zero subspace used for the gap.",
+        "evidence": {
+          "audit_sha256": "17810ef49d3e16f1603e0f8689af0e6bad735f9f9760c6868c25e238b9363ba5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f68fae92262bb5c6a28a0d67da580e60ad943667d129b9d2aaaf00faf58420e8"
+        },
+        "nonvacuity": "The cyclic group of order three with its two nonzero speeds is admissible. Every permitted group has at least two elements, so both state spaces have positive-dimensional mean-zero subspaces with nonempty finite spectra.",
+        "preparer": "site-publication-0851a9a9b1937596eb086ac3fe84e2a5bf6a61e5",
+        "reviewer": "site-review-t8gotKZd3pJy0Wjpm4ybcBB7zCO1m_Od3U46ZQtSMRE",
+        "source_sha256": "6638cd3103edcba9ca19b875e09500c6d0ee69539a9ecf02f212093673be9ecf",
+        "target_digest": "ed93769e5cd97e0528f93a0151e03fa89f15d9c8c8e9f47b77718d81dff3a277"
+      },
       "source": {
         "authors": [
           "Persi Diaconis",
@@ -35,7 +59,7 @@
         "revision": "0851a9a9b1937596eb086ac3fe84e2a5bf6a61e5",
         "sha256": "6638cd3103edcba9ca19b875e09500c6d0ee69539a9ecf02f212093673be9ecf"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ed93769e5cd97e0528f93a0151e03fa89f15d9c8c8e9f47b77718d81dff3a277"
     }
   }

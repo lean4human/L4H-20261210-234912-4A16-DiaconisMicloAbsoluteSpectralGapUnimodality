@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The minimum size is exactly two. The hypotheses permit self-inverse speeds and the zero speed when present, and periodic walks remain admissible.",
+      "clause": "group-and-generators",
+      "conclusion": "After the size-dependent constants are chosen, every eligible group and finset must admit the common turning parameter and all four claimed conditions.",
+      "definitions": "Closure under negation of a finset means the same as equality with its negative, since negation is an involution. Top additive subgroup closure means generation.",
+      "dependencies": "The mathematical data use Fintype, AddCommGroup, Finset cardinality and additive subgroup closure. The finite group may be represented by an isomorphic type in the stated universe.",
+      "hypotheses": "The target requires a finite Abelian group, finset size equal to the chosen number, negation closure and generation. The source setup on pages 577–578 supplies the symmetry convention.",
+      "nonvacuity": "The cyclic group of order three with the two nonzero residues satisfies symmetry and generates the whole group.",
+      "quantifiers": "For each natural number at least two the conclusion ranges over all finite Abelian groups and all admissible finsets of exactly that size.",
+      "scope_and_credit": "Diaconis and Miclo fix the finite group and symmetric generating set in their introductory construction and use that setup in Conjecture 1.3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the kernel resamples uniformly, and at one it fixes every speed including zero or any self-inverse speed present.",
+      "clause": "speed-interpolation",
+      "conclusion": "The resulting kernel is the convex combination of uniform speed resampling and keeping the current speed, with persistence as the identity weight.",
+      "definitions": "Equality of the two speeds adds the persistence term to the uniform term. Distinct speeds receive exactly the uniform term.",
+      "dependencies": "The formula uses finite cardinality and equality of the speed subtype. Equation (1.9) fixes the interpolation and Conjecture 1.3 specifies its identity endpoint.",
+      "hypotheses": "The speed set has at least two elements, which makes its cardinality a positive denominator. The interpolation is evaluated on the closed unit interval.",
+      "nonvacuity": "For any admissible speed set both the diagonal entries and the off-diagonal entries are defined, and their row sum is one.",
+      "quantifiers": "For each admissible speed set and real persistence parameter in the unit interval, the formula prescribes every pair of current and next speeds.",
+      "scope_and_credit": "The identity endpoint is the choice in Diaconis and Miclo’s Conjecture 1.3. Their preceding Theorem 1.2 concerns the forbidden-reversal choice.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The deterministic position update applies at both persistence endpoints and also when the current speed is zero.",
+      "clause": "position-speed-kernel",
+      "conclusion": "The entry equals the speed transfer probability when the destination position is correct, and zero for other destination positions.",
+      "definitions": "The state space pairs a position in the group with a speed in the generating set. The mandatory next position is the current position plus the current speed.",
+      "dependencies": "Equation (1.6) provides the position update. The support of (1.10) is identified with the product by taking the second position minus the first.",
+      "hypotheses": "The shared speed kernel is homogeneous in position and both speeds are in the given symmetric set. This is the additive form of the source construction.",
+      "nonvacuity": "For every state there is a unique allowed next position and the probabilities of the possible next speeds sum to one.",
+      "quantifiers": "The matrix entry is specified for all old and new position–speed states at each persistence parameter in the unit interval.",
+      "scope_and_credit": "Diaconis and Miclo define the position–speed coordinates on page 577 and use the associated second-order kernel for the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Uniform stationarity persists at both endpoints, including the identity-speed endpoint where there are separate invariant speed classes.",
+      "clause": "stationary-pair-law",
+      "conclusion": "The formula uses the common stationary weight in the position–speed mean-zero restriction. The row and column sums of the speed kernel are one, so the uniform law is invariant.",
+      "definitions": "The bijection sends a supported position pair to its first position and its displacement. Uniform pair weights become reciprocal product cardinality in those coordinates.",
+      "dependencies": "This weight is (1.10) transported by the position–speed coordinate bijection. The support restriction on page 582 explains the exclusion of zero-mass pairs.",
+      "hypotheses": "The speed set is symmetric. Under trajectory reversal a pair with successive speeds is reversed and both speeds change sign, preserving the interpolation entries.",
+      "nonvacuity": "The group and the speed set are both nonempty. The product cardinality is positive and the weights sum to one.",
+      "quantifiers": "The pair law has the same mass at every supported pair, for each finite group, admissible speed set and persistence parameter in the interval.",
+      "scope_and_credit": "The pair law and trajectory reversibility come from Diaconis and Miclo’s construction. Their conjecture studies a fixed family with these features.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero increment gives a self-loop when included. A bipartite walk can have zero absolute gap, so no positive-gap assumption is used.",
+      "clause": "first-order-walk",
+      "conclusion": "The first-order absolute gap is computed with the same spectral-gap construction using equal weights over positions in the group.",
+      "definitions": "One step adds a uniform increment from the generating set. The probability is the reciprocal of its size for eligible differences and zero otherwise.",
+      "dependencies": "Equation (1.8) identifies the walk by its increment law. The uniform law over speeds is fixed on page 578, and the analogous first-order gap is described on page 576.",
+      "hypotheses": "Symmetry of the generating set is inherited from the source setup. Translation is a bijection, and the uniform group law is invariant.",
+      "nonvacuity": "The generating set is nonempty and the finite group has at least two elements. Thus both the kernel denominator and the mean-zero spectral restriction are well-defined.",
+      "quantifiers": "The first-order kernel prescribes a transition for every ordered pair of positions in each admissible finite group.",
+      "scope_and_credit": "This is the comparison walk of Diaconis and Miclo, obtained from the pair law by conditioning on the initial position.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "This construction allows zero eigenvalues and unit-modulus eigenvalues that have mean-zero eigenfunctions, including at reducible endpoints.",
+      "clause": "weighted-eigenspace",
+      "conclusion": "The pointwise matrix eigenvalue equation describes the spectrum of the restriction in finite complex dimension.",
+      "definitions": "The weighted sum is the stationary expectation. The requirement that at least one value is nonzero makes the vector an eigenfunction.",
+      "dependencies": "Page 575 defines the complex, stationary-mean-zero restriction. The target uses finite sums and complex scalar multiplication to give exactly its eigenvalue equation.",
+      "hypotheses": "Stationarity preserves the zero-mean subspace because averaging the image by the stationary law gives the original average.",
+      "nonvacuity": "The group has at least two states and the product has at least four. Both zero-mean spaces have positive dimension.",
+      "quantifiers": "The eigenvalue set ranges over complex numbers with an existential complex-valued eigenfunction and a row equation at every state.",
+      "scope_and_credit": "The paper by Diaconis and Miclo uses this restriction in its gap definition for the pair chain, and gives the corresponding first-order definition on page 576.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Negative and complex eigenvalues enter by modulus. A mean-zero eigenvalue of modulus one gives gap zero and remains in the domain.",
+      "clause": "absolute-spectral-gap",
+      "conclusion": "Subtracting the maximal eigenvalue modulus from one gives the absolute gap for both the product kernel and the first-order walk.",
+      "definitions": "The real supremum of the norm image equals the maximum in the source because a nonempty finite set of moduli has a maximum.",
+      "dependencies": "The formula is the paper’s spectral-gap definition on pages 575–576. Lean expresses it by the supremum of the complex norms.",
+      "hypotheses": "Each transition matrix is stochastic and preserves its weighted mean. The eigenvalues therefore have modulus at most one and the gap is nonnegative.",
+      "nonvacuity": "On each admissible state space the mean-zero subspace has positive finite dimension. A complex linear map on it has a nonempty finite spectrum.",
+      "quantifiers": "The gap is computed for each of the given kernels using the moduli of all eigenvalues of its stationary-mean-zero restriction.",
+      "scope_and_credit": "The modulus definition is the one used by Diaconis and Miclo. Trureturing’s counterexample targets that same spectral gap.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two intervals meet at the turning parameter. A zero or unit turning parameter makes one interval a singleton and the conditions stay weak.",
+      "clause": "weak-unimodality",
+      "conclusion": "The curve must be nondecreasing from zero through the turning point and nonincreasing from the turning point through one.",
+      "definitions": "Lean MonotoneOn expresses nondecrease, and AntitoneOn expresses nonincrease. Set.Icc includes both endpoints.",
+      "dependencies": "Printed page 580 explicitly gives both closed intervals. The Lean clause depends on the position–speed absolute gap defined above.",
+      "hypotheses": "The turning parameter belongs to the closed unit interval and the curve uses the conjecture’s fixed identity-endpoint interpolation.",
+      "nonvacuity": "The unit interval is nonempty and eligible walks exist. The pinned counterexample shows an admissible instance in which the required turning point fails.",
+      "quantifiers": "Each admissible instance has one existential real turning parameter, which is used on both closed monotonicity intervals.",
+      "scope_and_credit": "The weak unimodality clause is Diaconis and Miclo’s. The later Trureturing counterexample refutes it and thereby the full conjunction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the first-order gap is zero, both bounds become zero and force zero at the turning point, with both comparison constants still strictly positive.",
+      "clause": "square-root-comparison",
+      "conclusion": "The smaller constant times the square root is a lower bound, and the larger constant times it is an upper bound, at the same turning point.",
+      "definitions": "The comparison uses the real square root of the first-order absolute gap and the position–speed absolute gap evaluated at the turning point.",
+      "dependencies": "The closing display on printed page 580 gives both radicals and bound directions. Its cardinality-dependence phrase gives the scope of the constants.",
+      "hypotheses": "The constants satisfy strict positivity and strict ordering. The actual lower and upper estimates are weak inequalities, and the first-order gap can be zero.",
+      "nonvacuity": "The interval contains permissible turning parameters and the class of eligible instances includes walks with positive first-order gap.",
+      "quantifiers": "Two ordered positive real constants are chosen for each generating-set size before the instances. One instance-dependent turning parameter is shared with both monotonicity clauses.",
+      "scope_and_credit": "Both estimates belong to the conjecture of Diaconis and Miclo. The later fixed refutation decides the conjunction through its monotonicity component.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f68fae92262bb5c6a28a0d67da580e60ad943667d129b9d2aaaf00faf58420e8",
+  "repository": "lean4human/L4H-20261210-234912-4A16-DiaconisMicloAbsoluteSpectralGapUnimodality",
+  "reviewer_operation": "site-review-t8gotKZd3pJy0Wjpm4ybcBB7zCO1m_Od3U46ZQtSMRE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "We compared the complete text and both radicals of Conjecture 1.3 on printed page 580 of the journal edition against the frozen statement and target. The preceding setup fixes the symmetric generators, uniform increment law, homogeneous position–speed transition and stationary pair law. Pages 575–576 give the absolute gaps, and page 582 specifies the support coordinates. The target includes both monotonicity directions on closed intervals and both square-root bounds at their common turning parameter. The constants are interpreted as uniform over the groups and generating sets of each size, following the stated allowance for cardinality dependence. The source attributes the conjecture to Diaconis and Miclo. The distinct Trureturing result supplies a later refutation.",
+  "source_digest": "6638cd3103edcba9ca19b875e09500c6d0ee69539a9ecf02f212093673be9ecf",
+  "target_id": "proposition"
+}
